@@ -1,0 +1,101 @@
+Welcome to Plinth!
+
+## Introduction
+Plinth is a small library of classes and functions that help with generic tasks by providing string manipulation, multiple interpolation methods, simple random number generator, cubic Bezier calculator and more, including specific SFML stuff such as: extended list of named colours, common anchors of objects, image manipulation and even more!
+
+## Features
+### Main
+- **Generic**  
+All functions are templated.  
+Fully templated inclusion. Includes common functions such as min, max, swap, clamp (doesn't allow a value to leave a range), inRange (tests to see if a value is in a range - boundaries included), withinRange (same as inRange but boundaries are not included), pullRange (adjusts the range to match the value if outside of the range). Also defines simple templated Vector2 and Vector3 structs with alias shortcuts for doubles, unsigned ints, and signed ints.
+
+- **Ascii**  
+Header only.  
+List of constants for ascii codes. Multiple definitions based on the chosen list.
+
+- **Bezier**  
+Templated class.  
+Does cubic bezier calculations using four control points.
+
+- **Color**  
+Colour classes/structs that include manipulation and conversion between types. Types include RGB, CMYK, HSL, and HSV. Rgb type can provide its relative luminance, its hex value, and can be constructed from: any other type in this inclusion, a value (including hexadecimals constants e.g. 0xffff00), a hexademical string, or a random colour (two types - rand()-based and Plinth's own Random-based)
+
+- **Indexed Map**  
+Templated class.  
+Container to allow an indexed map. Similar to std::map but also allows access through indices.
+
+- **Math**  
+All functions are templated.  
+Some generic mathematical functions and constants. Defines pi (as a double), and some other typed versions, converts radian to degrees and vice versa, returns the modulus of a floating point division, calculates the dot product of any matching pair of vectors.
+ 
+- **Number Base**  
+Converts from decimal (int) to hexadecimal (string) and vice versa.
+
+- **Random**  
+Small class that generates random numbers within a given range. A range can be stored and re-used or a temporary range can be specified at the time of generating a value. Uses <random> library and is set to Mersenne Twister 19937.
+
+- **Strings**  
+String manipulation functions such as: upper and lower case conversion, padding (left or right), replacing characters, "passwordify" a string, test if alphanumeric, concatenate a vector of strings into one string.
+ 
+- **Tween**  
+All functions are templated.  
+A number of different interpolation functions. Interpolates any type as long as they can use the required operators on the required types. Linear requires only multiplication with a POD (alpha) and addition to its own type. Eases in, out, or both.
+  
+- **Tween Piecewise**  
+Templated class.  
+Allows piecewise linear interpolation.
+
+
+### Additions
+#### SFML
+- **Generic**  
+Get the length of a two- or three-dimensional sf::Vector, or its square (quicker), direct rounding of [sf::Vector2] or [sf::Vector3]s, test for intersection of lines, test if a point in inside a polygon, get a bounding box from a vector of vertices, change the alpha of a colour (using 0-255 or 0.f - 1.f), convert from [sf::Vector2] or [sf::Vector3] to pl::Vector and back, convert to [sf::Color] from pl::Color::Rgb, get sf::Color from a single value (will accept a large integer or a hexadecimal value e.g. [sf::Color] yellow = pl::Sfml::colorFromValue(0xffff00); ).
+
+- **Anchor**  
+Header only.  
+Get positions of corners or edge centres using either local or global bounds. Bounds are axis-aligned rectangles.
+
+- **Colors**  
+Header only.  
+This creates an extended list of [sf::Color] constants that includes many more colours than the SFML defaults.
+
+- **Image**  
+[sf::Image] manipulation functions such as clearing the image with a single colour while retaining its original transparency, conversion to greyscale, alpha manipulation.
+
+- **Image Channel**  
+Class that holds a single image channel separately from the image or other channels that allows single-channel manipulation. Includes manipulation methods.
+
+- **Keyboard**  
+Allows a string to be returned from an [sf::Keyboard::Key] which describes the key.
+
+- **Key Map**  
+A class that stores a map of key controls and can be accessed via their string key or their index. The map can be modified at any time.
+
+## Information
+Most of Plinth's functions/classes are in the `pl` namespace.
+
+Plinth has two main lists of inclusion:  
+`<Plinth/all.hpp` and `<Plinth/Sfml/all.hpp>`  
+However, there are some shortcuts available:  
+`<Plinth.hpp>` = `<Plinth/all.hpp>`  
+`<Plinth/Sfml.hpp>` = `<Plinth/Sfml/all.hpp>`  
+`<PlinthSfml.hpp>` includes both `<Plinth/all.hpp>` and `<Plinth/Sfml.hpp>`
+
+Plinth's main section has no external dependencies.  
+Plinth's SFML addition requires [SFML].  
+Some of the examples may depend on external libraries.
+
+
+
+
+
+
+
+
+
+[SFML]: http://www.sfml-dev.org/
+[sf::Keyboard::Key]: http://www.sfml-dev.org/documentation/2.3.1/classsf_1_1Keyboard.php#acb4cacd7cc5802dec45724cf3314a142
+[sf::Vector2]: http://www.sfml-dev.org/documentation/2.3.1/classsf_1_1Vector2.php
+[sf::Vector3]: http://www.sfml-dev.org/documentation/2.3.1/classsf_1_1Vector3.php
+[sf::Color]: http://www.sfml-dev.org/documentation/2.3.1/classsf_1_1Color.php
+[sf::Image]: http://www.sfml-dev.org/documentation/2.3.1/classsf_1_1Image.php
