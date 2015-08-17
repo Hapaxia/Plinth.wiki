@@ -20,6 +20,9 @@ Does cubic bezier calculations using four control points.
 - **Color**  
 Colour classes/structs that include manipulation and conversion between types. Types include RGB, CMYK, HSL, and HSV. Rgb type can provide its relative luminance, its hex value, and can be constructed from: any other type in this inclusion, a value (including hexadecimals constants e.g. 0xffff00), a hexademical string, or a random colour (two types - rand()-based and Plinth's own Random-based)
 
+- **File**  
+Functions for basic loading and saving of - or just retrieving the size of - text or binary files.
+
 - **Indexed Map**  
 Templated class.  
 Container to allow an indexed map. Similar to std::map but also allows access through indices.
@@ -33,6 +36,9 @@ Converts from decimal (int) to hexadecimal (string) and vice versa.
 
 - **Random**  
 Small class that generates random numbers within a given range. A range can be stored and re-used or a temporary range can be specified at the time of generating a value. Uses <random> library and is set to Mersenne Twister 19937.
+
+- **String From**  
+Returns a string representation of a value in many types including Vector2 and Vector3, Range, AreaRange, bool, and for everything not defined, returns the result of its std::to_string().
 
 - **Strings**  
 String manipulation functions such as: upper and lower case conversion, padding (left or right), replacing characters, "passwordify" a string, test if alphanumeric, concatenate a vector of strings into one string.
@@ -71,6 +77,12 @@ Allows a string to be returned from an [sf::Keyboard::Key] which describes the k
 - **Key Map**  
 A class that stores a map of key controls and can be accessed via their string key or their index. The map can be modified at any time.
 
+- **Resource Manager Basic**  
+Basic resource manager for loading and storing [sf::Font]s, [sf::Image]s, [sf::Texture]s and [sf::SoundBuffer]s.
+
+- **String From**  
+Extends `stringFrom()` to include many SFML types: [sf::Keyboard::Key], [sf::VideoMode], [sf::Color] and both [sf::Vector2] and [sf::Vector3].
+
 ## Information
 Most of Plinth's functions/classes are in the `pl` namespace.
 
@@ -79,7 +91,8 @@ Plinth has two main lists of inclusion:
 However, there are some shortcuts available:  
 `<Plinth.hpp>` = `<Plinth/all.hpp>`  
 `<Plinth/Sfml.hpp>` = `<Plinth/Sfml/all.hpp>`  
-`<PlinthSfml.hpp>` includes both `<Plinth/all.hpp>` and `<Plinth/Sfml.hpp>`
+`<PlinthSfml.hpp>` includes both `<Plinth/all.hpp>` and `<Plinth/Sfml.hpp>`  
+Note that `<Plinth/Sfml.hpp>` includes all of the Sfml additions, whereas `<PlinthSfml.hpp>` also includes the standard Plinth inclusions. Remember this: `"PlinthSfml" = "Plinth" + "Sfml"`
 
 Plinth's main section has no external dependencies.  
 Plinth's SFML addition requires [SFML].  
@@ -99,3 +112,7 @@ Some of the examples may depend on external libraries.
 [sf::Vector3]: http://www.sfml-dev.org/documentation/2.3.1/classsf_1_1Vector3.php
 [sf::Color]: http://www.sfml-dev.org/documentation/2.3.1/classsf_1_1Color.php
 [sf::Image]: http://www.sfml-dev.org/documentation/2.3.1/classsf_1_1Image.php
+[sf::Font]: http://www.sfml-dev.org/documentation/2.3.1/classsf_1_1Font.php
+[sf::Texture]: http://www.sfml-dev.org/documentation/2.3.1/classsf_1_1Texture.php
+[sf::SoundBuffer]: http://www.sfml-dev.org/documentation/2.3.1/classsf_1_1SoundBuffer.php
+[sf::VideoMode]: http://www.sfml-dev.org/documentation/2.3.1/classsf_1_1VideoMode.php
