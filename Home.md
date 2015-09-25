@@ -94,6 +94,8 @@ However, there are some shortcuts available:
 `<PlinthSfml.hpp>` includes both `<Plinth/all.hpp>` and `<Plinth/Sfml.hpp>`  
 Note that `<Plinth/Sfml.hpp>` includes all of the Sfml additions, whereas `<PlinthSfml.hpp>` also includes the standard Plinth inclusions. Remember this: `"PlinthSfml" = "Plinth" + "Sfml"`
 
+Plinth and Plinth/Sfml should be built separately or as separate modules/projects.
+
 Plinth's main section has no external dependencies.  
 Plinth's SFML addition requires [SFML].  
 Some of the examples may depend on external libraries.
