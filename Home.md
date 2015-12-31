@@ -55,7 +55,7 @@ Allows piecewise linear interpolation.
 ### Additions
 #### SFML
 - **Generic**  
-Get the length of a two- or three-dimensional sf::Vector, or its square (quicker), direct rounding of [sf::Vector2] or [sf::Vector3]s, test for intersection of lines, test if a point in inside a polygon, get a bounding box from a vector of vertices, change the alpha of a colour (using 0-255 or 0.f - 1.f), convert from [sf::Vector2] or [sf::Vector3] to pl::Vector and back, convert to [sf::Color] from pl::Color::Rgb, get sf::Color from a single value (will accept a large integer or a hexadecimal value e.g. [sf::Color] yellow = pl::Sfml::colorFromValue(0xffff00); ).
+Get the length of a two- or three-dimensional sf::Vector, or its square (quicker), direct rounding of [sf::Vector2]s or [sf::Vector3]s, direct abs of [sf::Vector2]s or [sf::Vector3]s, test for intersection of lines, test if a point in inside a polygon, get a bounding box from a vector of vertices, change the alpha of a colour (using 0-255 or 0.f - 1.f), convert from [sf::Vector2] or [sf::Vector3] to pl::Vector and back, convert to [sf::Color] from pl::Color::Rgb, get sf::Color from a single value (will accept a large integer or a hexadecimal value e.g. [sf::Color] yellow = pl::Sfml::colorFromValue(0xffff00); ).
 
 - **Anchor**  
 Header only.  
