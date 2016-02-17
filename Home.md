@@ -7,7 +7,19 @@ Plinth is a small library of classes and functions that help with generic tasks 
 ### Main
 - **Generic**  
 All functions are templated.  
-Fully templated inclusion. Includes common functions such as min, max, swap, clamp (doesn't allow a value to leave a range), inRange (tests to see if a value is in a range - boundaries included), withinRange (same as inRange but boundaries are not included), pullRange (adjusts the range to match the value if outside of the range). Also defines simple templated Vector2 and Vector3 structs with alias shortcuts for doubles, unsigned ints, and signed ints.
+Fully templated inclusion. Includes common functions such as min, max, swap
+
+- **Vectors**  
+Fully templated.
+Defines vector types: Vector2 and Vector3, which can have any component type. They have alias shortcuts for doubles, unsigned ints, and signed ints
+
+- **Ranges**  
+Fully templated.
+Defines range types: Range (one-dimensional) and RangeArea (two-dimensional), which can have any component type. They have a number of useful methods such as three different clamps (clamp doesn't allow a value to be outside of the range), contains (tests to see if a value is in a range), overlaps (tests to see if another range overlaps the range)
+
+- **Sizes**
+Fully templated.
+Defines simple, light-weight struct types: Size2 (contains x and y components) and Size3 (contains x, y and z components). Vectors and Ranges can convert to and from Sizes. Alias shortcuts do not include signed ints as a size cannot be negative. Sizes have a method to get the overall size: Size2 has getArea() and Size3 has getVolume()
 
 - **Ascii**  
 Header only.  
@@ -38,10 +50,10 @@ Converts from decimal (int) to hexadecimal (string) and vice versa.
 Small class that generates random numbers within a given range. A range can be stored and re-used or a temporary range can be specified at the time of generating a value. Uses <random> library and is set to Mersenne Twister 19937.
 
 - **String From**  
-Returns a string representation of a value in many types including Vector2 and Vector3, Range, AreaRange, bool, and for everything not defined, returns the result of its std::to_string().
+Returns a string representation of a value in many types including Vectors, Ranges, Sizes, bool, and for everything not defined, returns the result of its std::to_string().
 
 - **Strings**  
-String manipulation functions such as: upper and lower case conversion, padding (left or right), replacing characters, "passwordify" a string, test if alphanumeric, concatenate a vector of strings into one string.
+String manipulation functions such as: upper and lower case conversion, capitalisation, padding (left and/or right), trimming (left and/or right), replacing characters, "passwordify" a string, test if alphanumeric, concatenate a vector of strings into one string.
  
 - **Tween**  
 All functions are templated.  
