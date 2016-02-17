@@ -17,7 +17,7 @@ Defines vector types: Vector2 and Vector3, which can have any component type. Th
 Fully templated.
 Defines range types: Range (one-dimensional) and RangeArea (two-dimensional), which can have any component type. They have a number of useful methods such as three different clamps (clamp doesn't allow a value to be outside of the range), contains (tests to see if a value is in a range), overlaps (tests to see if another range overlaps the range)
 
-- **Sizes**
+- **Sizes**  
 Fully templated.
 Defines simple, light-weight struct types: Size2 (contains x and y components) and Size3 (contains x, y and z components). Vectors and Ranges can convert to and from Sizes. Alias shortcuts do not include signed ints as a size cannot be negative. Sizes have a method to get the overall size: Size2 has getArea() and Size3 has getVolume()
 
