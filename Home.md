@@ -47,13 +47,13 @@ Some generic mathematical functions and constants. Defines pi (as a double), and
 Converts from decimal (int) to hexadecimal (string) and vice versa.
 
 - **Random**  
-Small class that generates random numbers within a given range. A range can be stored and re-used or a temporary range can be specified at the time of generating a value. Uses <random> library and is set to Mersenne Twister 19937.
+Small class that generates random numbers within a given range. A range can be stored and re-used or a temporary range can be specified at the time of generating a value. Uses `<random>` library and is set to Mersenne Twister 19937.
 
 - **String From**  
 Returns a string representation of a value in many types including Vectors, Ranges, Sizes, bool, and for everything not defined, returns the result of its std::to_string().
 
 - **Strings**  
-String manipulation functions such as: upper and lower case conversion, capitalisation, padding (left and/or right), trimming (left and/or right), replacing characters, "passwordify" a string, test if alphanumeric, concatenate a vector of strings into one string.
+String manipulation functions such as: upper and lower case conversion, capitalisation, padding (left and/or right), trimming (left and/or right), replacing characters, "passwordify" a string, test if alphanumeric, concatenate a vector of strings into one string, formatting a string.
  
 - **Tween**  
 All functions are templated.  
@@ -82,9 +82,6 @@ This creates an extended list of [sf::Color] constants that includes many more c
 
 - **Image Channel**  
 Class that holds a single image channel separately from the image or other channels that allows single-channel manipulation. Includes manipulation methods.
-
-- **Keyboard**  
-Allows a string to be returned from an [sf::Keyboard::Key] which describes the key.
 
 - **Key Map**  
 A class that stores a map of key controls and can be accessed via their string key or their index. The map can be modified at any time.
