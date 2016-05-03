@@ -61,7 +61,11 @@ A number of different interpolation functions. Interpolates any type as long as 
   
 - **Tween Piecewise**  
 Templated class.  
-Allows piecewise linear interpolation.
+Allows piecewise linear interpolation of standard or custom types.
+
+- **Tween Track**  
+Templated class.  
+Allows piecewise linear or Bezier (easing) interpolation of types that are castable to double. Each node can have custom easing settings. Useful for individual parameters. Complex/custom types can be represented using multiple tracks.
 
 
 ### Additions
