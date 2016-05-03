@@ -65,7 +65,7 @@ Allows piecewise linear interpolation of standard or custom types.
 
 - **Tween Track**  
 Templated class.  
-Allows piecewise linear or Bezier (easing) interpolation of types that are castable to double. Each node can have custom easing settings. Useful for individual parameters. Complex/custom types can be represented using multiple tracks.
+Allows piecewise linear, Bezier (easing) or step interpolation of types that are castable to double. Each node can have custom easing settings. Useful for individual parameters. Complex/custom types can be represented using multiple tracks.
 
 
 ### Additions
