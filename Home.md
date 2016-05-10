@@ -68,7 +68,7 @@ Templated class.
 Allows piecewise linear, Bezier (easing) or step interpolation of types that are castable to double. Each node can have custom easing settings. Useful for individual parameters. Complex/custom types can be represented using multiple tracks, or Tween Tracks (TweenTrack2/TweenTrack3) - see below.
 
 - **Tween Tracks**  
-Templated classes.
+Templated classes.  
 Includes TweenTrack2 and TweenTrack3, which store two and three tracks (Tween Track above) respectively. Each track is a public member so can be accessed directly. Tracks can also be used together using the methods provided with these classes. For example, a node can be added to all tracks at once. A Plinth Vector2 or Vector3 can be returned from a specific position/time to retrieve the current state of all the tracks. Note that all tracks must be the same data type.
 
 ### Additions
