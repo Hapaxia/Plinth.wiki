@@ -1,7 +1,7 @@
 Welcome to Plinth!
 
 ## Introduction
-Plinth is a small library of classes and functions that help with generic tasks by providing string manipulation, multiple interpolation methods, simple random number generator, cubic Bezier calculator and more, including specific SFML stuff such as: extended list of named colours, common anchors of objects, image manipulation and even more!
+Plinth is a small library of classes and functions that help with generic tasks by providing string manipulation, multiple interpolation methods, animation tracks, simple random number generator, cubic Bezier calculator and more, including specific SFML stuff such as: extended list of named colours, common anchors of objects, image manipulation and even more!
 
 ## Features
 ### Main
