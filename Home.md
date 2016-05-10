@@ -80,6 +80,9 @@ Get the length of a two- or three-dimensional sf::Vector, or its square (quicker
 Header only.  
 Get positions of corners or edge centres using either local or global bounds. Bounds are axis-aligned rectangles.
 
+- **Animation**
+Includes Animation Tracks (specialised SFML versions of Plinth's Tween Track) and also preset Animation classes that contain animation tracks for SFML objects.
+
 - **Colors**  
 Header only.  
 This creates an extended list of [sf::Color] constants that includes many more colours than the SFML defaults.
