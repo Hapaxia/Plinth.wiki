@@ -27,7 +27,7 @@ List of constants for ascii codes. Multiple definitions based on the chosen list
 
 - **Bezier**  
 Templated class.  
-Does cubic bezier calculations using four control points.
+Performs cubic bezier calculations using four control points.
 
 - **Color**  
 Colour classes/structs that include manipulation and conversion between types. Types include RGB, CMYK, HSL, and HSV. Rgb type can provide its relative luminance, its hex value, and can be constructed from: any other type in this inclusion, a value (including hexadecimals constants e.g. 0xffff00), a hexademical string, or a random colour (two types - rand()-based and Plinth's own Random-based)
@@ -80,7 +80,7 @@ Get the length of a two- or three-dimensional sf::Vector, or its square (quicker
 Header only.  
 Get positions of corners or edge centres using either local or global bounds. Bounds are axis-aligned rectangles.
 
-- **Animation**
+- **Animation**  
 Includes Animation Tracks (specialised SFML versions of Plinth's Tween Track) and also preset Animation classes that contain animation tracks for SFML objects.
 
 - **Colors**  
@@ -103,7 +103,7 @@ Basic resource manager for loading and storing [sf::Font]s, [sf::Image]s, [sf::T
 Extends `stringFrom()` to include many SFML types: [sf::Keyboard::Key], [sf::VideoMode], [sf::Color] and both [sf::Vector2] and [sf::Vector3].
 
 ## Information
-Most of Plinth's functions/classes are in the `pl` namespace.
+Most of Plinth's functions/classes are in the `pl` namespace, although its full name (`plinth`) can also be used.
 
 Plinth has two main lists of inclusion:  
 `<Plinth/all.hpp` and `<Plinth/Sfml/all.hpp>`  
