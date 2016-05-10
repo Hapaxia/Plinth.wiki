@@ -7,7 +7,7 @@ Plinth is a small library of classes and functions that help with generic tasks 
 ### Main
 - **Generic**  
 All functions are templated.  
-Fully templated inclusion. Includes common functions such as min, max, swap
+Fully templated inclusion. Includes common functions such as min, max, swap, toggle, ordering two values and reading an integer from a series of bytes
 
 - **Vectors**  
 Fully templated.
