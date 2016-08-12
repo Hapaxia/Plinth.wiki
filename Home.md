@@ -50,7 +50,7 @@ Converts from decimal (int) to hexadecimal (string) and vice versa.
 Small class that generates random numbers within a given range. A range can be stored and re-used or a temporary range can be specified at the time of generating a value. Uses `<random>` library and is set to Mersenne Twister 19937.
 
 - **String From**  
-Returns a string representation of a value in many types including Vectors, Ranges, Sizes, bool, and for everything not defined, returns the result of its std::to_string().
+Returns a string representation of a value in many types including: Vectors, Ranges, Sizes and bool, converts const char* to a string and, for everything not defined, returns the result of its std::to_string().
 
 - **Strings**  
 String manipulation functions such as: upper and lower case conversion, capitalisation, padding (left and/or right), trimming (left and/or right), replacing characters, "passwordify" a string, test if alphanumeric, concatenate a vector of strings into one string, formatting a string.
