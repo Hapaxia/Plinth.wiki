@@ -1,7 +1,7 @@
 Welcome to Plinth!
 
 ## Introduction
-Plinth is a small library of classes and functions that help with generic tasks by providing string manipulation, multiple interpolation methods, animation tracks, simple random number generator, cubic Bezier calculator and more, including specific SFML stuff such as: extended list of named colours, common anchors of objects, image manipulation and even more!
+Plinth is a small library of classes and functions that help with generic tasks by providing string manipulation, multiple interpolation methods, animation tracks, simple random number generator, cubic Bezier calculator, multiple types (including Vector, Range, Lax) and more, including specific SFML stuff such as: extended list of named colours, common anchors of objects, image manipulation and even more!
 
 ## Features
 ### Main
@@ -9,9 +9,13 @@ Plinth is a small library of classes and functions that help with generic tasks 
 All functions are templated.  
 Fully templated inclusion. Includes common functions such as min, max, swap, toggle, ordering two values and reading an integer from a series of bytes
 
+- **Lax**
+Fully templated.
+Defines a less strict replacement type for any other standard number type. Lax has an internal epsilon, which can be changed per object, that it takes into account when comparing two values (two laxes or a lax and a standard number). This way, floating point types can be checked for equality. The underlying value type is chosen by template parameter. Lax adds the mod operator (%) that allows it to also be used by floating point types. Lax can also convert between different types automatically.
+
 - **Vectors**  
 Fully templated.
-Defines vector types: Vector2 and Vector3, which can have any component type. They have alias shortcuts for doubles, unsigned ints, and signed ints
+Defines vector types: Vector2 and Vector3, which can have any component type. They have alias shortcuts for doubles, floats, unsigned ints, signed ints, double-based Laxes and float-based Laxes. Vectors can be constructed: as zero (by default), as a copy of another vector of similar type, as a copy of another vector of a different type (automatically casted) or from a single value that populates all components equally. Vectors can also be set by their polar values - length/magnitude and angle/direction. Length and angle can also be set individually without affecting the other; the current length and angles can also be retured. Unit (normalised) vector can also be returned as well as the dot product with another vector. Vector3 also provides cross product with another vector.
 
 - **Ranges**  
 Fully templated.
@@ -50,7 +54,7 @@ Converts from decimal (int) to hexadecimal (string) and vice versa.
 Small class that generates random numbers within a given range. A range can be stored and re-used or a temporary range can be specified at the time of generating a value. Uses `<random>` library and is set to Mersenne Twister 19937.
 
 - **String From**  
-Returns a string representation of a value in many types including: Vectors, Ranges, Sizes and bool, converts const char* to a string and, for everything not defined, returns the result of its std::to_string().
+Returns a string representation of a value in many types including: Vectors, Ranges, Sizes, Laxes, pointers and bool, converts const char* to a string and, for everything not defined, returns the result of its std::to_string(). For number types, including Laxes, a second parameter can be included to specify the decimal precision.
 
 - **Strings**  
 String manipulation functions such as: upper and lower case conversion, capitalisation, padding (left and/or right), trimming (left and/or right), replacing characters, "passwordify" a string, test if alphanumeric, concatenate a vector of strings into one string, formatting a string.
@@ -74,7 +78,7 @@ Includes TweenTrack2 and TweenTrack3, which store two and three tracks (Tween Tr
 ### Additions
 #### SFML
 - **Generic**  
-Get the length of a two- or three-dimensional sf::Vector, or its square (quicker), direct rounding of [sf::Vector2]s or [sf::Vector3]s, direct abs of [sf::Vector2]s or [sf::Vector3]s, test for intersection of lines, test if a point in inside a polygon, get a bounding box from a vector of vertices, change the alpha of a colour (using 0-255 or 0.f - 1.f), convert from [sf::Vector2] or [sf::Vector3] to pl::Vector and back, convert to [sf::Color] from pl::Color::Rgb, get sf::Color from a single value (will accept a large integer or a hexadecimal value e.g. [sf::Color] yellow = pl::Sfml::colorFromValue(0xffff00); ).
+Get the length of a two- or three-dimensional sf::Vector, or its square (quicker), creation of an [sf::Vector2] or [sf::Vector3] from a single value that populates all components equally, direct rounding of [sf::Vector2]s or [sf::Vector3]s, direct abs of [sf::Vector2]s or [sf::Vector3]s, test for intersection of lines, test if a point in inside a polygon, get a bounding box from a vector of vertices, change the alpha of a colour (using 0-255 or 0.f - 1.f), convert from [sf::Vector2] or [sf::Vector3] to pl::Vector and back, convert to [sf::Color] from pl::Color::Rgb, get sf::Color from a single value (will accept a large integer or a hexadecimal value e.g. [sf::Color] yellow = pl::Sfml::colorFromValue(0xffff00); ).
 
 - **Anchor**  
 Header only.  
