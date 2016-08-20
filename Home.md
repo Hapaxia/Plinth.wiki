@@ -9,7 +9,7 @@ Plinth is a small library of classes and functions that help with generic tasks 
 All functions are templated.  
 Fully templated inclusion. Includes common functions such as min, max, swap, toggle, ordering two values and reading an integer from a series of bytes
 
-- **Lax**
+- **Lax**  
 Fully templated.
 Defines a less strict replacement type for any other standard number type. Lax has an internal epsilon, which can be changed per object, that it takes into account when comparing two values (two laxes or a lax and a standard number). This way, floating point types can be checked for equality. The underlying value type is chosen by template parameter. Lax adds the mod operator (%) that allows it to also be used by floating point types. Lax can also convert between different types automatically.
 
