@@ -91,6 +91,9 @@ Includes Animation Tracks (specialised SFML versions of Plinth's Tween Track) an
 Header only.  
 This creates an extended list of [sf::Color] constants that includes many more colours than the SFML defaults.
 
+- **Frame Sequence**  
+Allows frame IDs to be animated by specifying a sequence of key frames that include the IDs, which can be used more than once, and other properties such as offset, rotation, and frame delay/duration. Each (key) frame in the sequence has its own properties including the delay, allowing for irregular frame rates/delays. Sequences can be looped (cycle or ping pong) or not, or even played in reverse! The position in the sequence can be specified by key frame position or overall time, automating the animation process.
+
 - **Image**  
 [sf::Image] manipulation functions such as clearing the image with a single colour while retaining its original transparency, conversion to greyscale, alpha manipulation.
 
